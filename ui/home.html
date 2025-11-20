@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | PDF Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>📄 PDF Chatbot</h2>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</nav>
+
+<div class="home-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h3>Your PDFs</h3>
+
+        <div class="upload-box">
+            <input type="file" id="pdfUpload" accept="application/pdf">
+            <button onclick="uploadPDF()">Upload</button>
+            <p id="uploadStatus"></p>
+        </div>
+
+        <ul id="pdfList" class="pdf-list"></ul>
+    </aside>
+
+    <!-- Chat -->
+    <section class="chat-section">
+        <div class="chat-header">
+            <h3>Chat</h3>
+            <select id="docSelector"></select>
+        </div>
+
+        <div id="chatWindow" class="chat-window"></div>
+
+        <div class="chat-input-box">
+            <textarea id="question" placeholder="Ask something about the selected PDF..."></textarea>
+            <button class="send-btn" onclick="askQuestion()">Send</button>
+        </div>
+    </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

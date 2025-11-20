@@ -1,0 +1,10 @@
+Flask
+flask_sqlalchemy
+flask_cors
+werkzeug
+PyPDF2
+sentence-transformers
+chromadb
+groq
+PyJWT
+torch
